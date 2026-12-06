@@ -7,7 +7,37 @@ class BankAccout{
 	
 	public :
 		
-		void deposit(double amount)
+		   
+		BankAccount(){
+			
+			this->accountNumber = 0;
+			this->balance = 0;
+			this->accountHolderName = "";	
+		}
+		
+		virtual void deposit(double amount){
+			
+		}
+		
+		void setAccount(){
+			
+			cout << endl;
+			
+			cout << "Enter your Account Number -: ";
+			cin >> this->accountNumber;
+			
+			cout << "Enter your Accout Holder Name -: ";
+			cin >> this->accountHolderName;
+			
+			cout << "Enter your Balance -: ";
+			cin >> this->balance;
+			
+			cout << endl;
+		}
+		
+		void displayAccountInfo(){
+			
+		}
 		
 };
 
